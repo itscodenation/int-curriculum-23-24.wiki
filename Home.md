@@ -12,36 +12,17 @@
 - Unit 3: JavaScript Fundamentals I
 - Unit 4: JavaScript Fundamentals II
 - Unit 5: JavaScript Fundamentals II
+- Extensions
+- Other
 
 <br>
 
-Code Nation has compiled resources to support student learning on days that Code Nation Volunteers and Program Managers are not in the room. We recommend that you choose the resources that fit your classroom and student needs. You can use multiple different resources throughout the year, or just stick with one or two that you find work well. However, regardless of what you plan to teach on your non-Code Nation days, it's important to establish clear and consistent classroom procedures and routines that stay the same every day. This will help your students be most successful because they will know what to expect every day.
+Code Nation has compiled resources to support student learning on days that Code Nation Volunteers or Program Managers are not in the room. We recommend that you choose the resources that fit your classroom and student needs. You can use a variety of different resources throughout the year, or just stick with one or two that you find work well. Pick and choose as you need.
 
-- Digital Citizenship: 
-  - Learn about the principles of digital citizenship and understand the importance of being a responsible netizen.
-
-<br>
-
-## [Extensions](https://github.com/YourRepo/wiki/Extension)
-###  Functions
-Explore functions, the building blocks of code, and understand how they help in organizing and structuring your code.
-### Animations and Collisions
-Learn about animations in web pages and understand the concept of collision detection.
-
-<br>
-
-## [Non-Internet Activities](https://github.com/YourRepo/wiki/Non-Internet-Activities)
-Explore activities that do not require an internet connection but help in enhancing your coding skills.
-
-## [Games](https://github.com/YourRepo/wiki/Games)
-Check out fun and educational games that will help you solidify your coding concepts.
-
-## [Other](https://github.com/YourRepo/wiki/Other)
-Explore other miscellaneous resources that will be beneficial for your coding journey.
-
-## [Tech and Society](https://github.com/YourRepo/wiki/Tech-and-Society)
-Understand the impact of technology on society and the importance of being a responsible digital citizen.
-
+- Digital Citizenship 
+- Non-Internet Activities
+- Games
+- Tech & Society
 
 <br>
 

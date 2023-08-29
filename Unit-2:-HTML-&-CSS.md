@@ -1,4 +1,5 @@
 Dive deep into the building blocks of the web. Learn how to structure your web page and style it to your liking.
+<br>
 
 |Focus|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|

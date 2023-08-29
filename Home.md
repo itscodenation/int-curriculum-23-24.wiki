@@ -10,8 +10,12 @@
 - Unit 1: Welcome & Setup
 - Unit 2: HTML + CSS
 - Unit 3: JavaScript Fundamentals I
+  - Variables, Data Types, DOM Manipulation
 - Unit 4: JavaScript Fundamentals II
+  - Conditionals
 - Unit 5: JavaScript Fundamentals II
+  - Arrays
+  - Loops
 - Extensions
 - Other
 

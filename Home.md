@@ -44,6 +44,8 @@ Discover and explore the lesson plan structures from these platforms and how the
 - CS Principles
 - Creative Computing Guide
 
+<br>
+
 ---
 
 Feel free to explore each section at your own pace and don’t hesitate to revisit any section if needed. Remember, the journey of a thousand miles begins with a single step. So, let's get started!

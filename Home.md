@@ -26,15 +26,15 @@ Code Nation has compiled resources to support student learning on days that Code
 
 <br>
 
-## [Recommended Lesson Plan Structures](https://github.com/YourRepo/wiki/Recommeded-Lesson-Plan-Structures)
+## Recommended Lesson Plan Structures
 Discover and explore the lesson plan structures from these platforms and how they can be beneficial for your learning journey.
-### Code HS
-### Codecademy
-### Khan Academy
-### CS Principles
-### Creative Computing Guide
+- Code HS
+- Codecademy
+- Khan Academy
+- CS Principles
+- Creative Computing Guide
 
-## [Tech in the News](https://github.com/YourRepo/wiki/Tech-in-the-News)
+## Tech in the News
 Stay updated with the latest happenings in the world of technology.
 
 ---

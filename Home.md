@@ -31,6 +31,7 @@
 - Digital Citizenship 
 - Non-Internet Activities
 - Games
+- Tech in the News
 - Tech & Society
 
 <br>
@@ -42,9 +43,6 @@ Discover and explore the lesson plan structures from these platforms and how the
 - Khan Academy
 - CS Principles
 - Creative Computing Guide
-
-## Tech in the News
-Stay updated with the latest happenings in the world of technology.
 
 ---
 

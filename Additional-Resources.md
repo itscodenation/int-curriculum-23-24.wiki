@@ -48,7 +48,7 @@ General Lesson Plan
 
 ---
 
-## Non-Internet Activities
+# Non-Internet Activities
 
 |Resource and Description|
 |:-------|
@@ -58,7 +58,7 @@ General Lesson Plan
 
 ----
 
-## Games
+# Games
 
 |Resource and Description|
 |:-------|
@@ -74,7 +74,7 @@ General Lesson Plan
 
 
 
-## Tech in the News
+# Tech in the News
 Tech in the News Lesson Plan
 It's important for students to be aware of what's happening in the tech industry and how it affects them. We suggest several topics, but you are welcome to add additional subjects or choose articles that are more recent. You can print articles and do this activity without computers, or have students read the articles online (check for news sites without paywalls) and answer questions on Google Classroom.
 

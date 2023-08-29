@@ -2,6 +2,21 @@ Learn about the principles of digital citizenship and understand the importance 
 
 <br>
 
+[Digital Citizenship](https://www.commonsense.org/education/digital-citizenship/curriculum) Lesson Plan
+Common Sense Education offers a full digital citizenship curriculum, including all materials and lesson plans.
+
+General Lesson Plan
+|Section|What to Do|Materials|
+|:-------|:-------|:-------|
+|Do Now (5 min)|Follow the Common Sense Education lesson plan for the day!|Paper do now|
+|Opening (3 min)|Follow the Common Sense Education lesson plan for the day!|Common Sense Education lesson plan and any listed resources|
+|Direct Teach (7 min) |Follow the Common Sense Education lesson plan for the day!|Common Sense Education lesson plan and any listed resources|
+|Guided Practice (10 min)|Follow the Common Sense Education lesson plan for the day!|Common Sense Education lesson plan and any listed resources|
+|Independent Practice (15 min)|Follow the Common Sense Education lesson plan for the day!Common Sense Education lesson plan and any listed resources|
+|Closing / Exit ticket (5 min)|Follow the Common Sense Education lesson plan for the day!|Common Sense Education lesson plan and any listed resources|
+
+<br>
+
 |Resource & Description|Theme|Minutes|
 |:-------|:-------|:-------|
 |[My Digital Life is Like...](https://www.commonsense.org/education/digital-citizenship/lesson/my-digital-life-is-like): We often use our phones or other devices without even thinking about it. But paying closer attention to how -- and how much -- we use digital media can help us find better balance in our lives. Challenge students to truly consider how digital media adds to -- or takes away from -- their overall quality of life.| Media Balance and Wellbeing|45|

@@ -1,4 +1,4 @@
-## Digital Citizenship
+# Digital Citizenship
 
 Learn about the principles of digital citizenship and understand the importance of being a responsible netizen.
 

@@ -16,11 +16,13 @@ Get started with essential guides and resources that are crucial for your coding
 <br>
 
 ## [Units](https://github.com/YourRepo/wiki/Units)
-### Unit 1: Welcome & Setup
-### Unit 2: HTML + CSS
-### Unit 3: JavaScript Fundamentals I
-### Unit 4: JavaScript Fundamentals II
-### Unit 5: JavaScript Fundamentals II
+This page includes supplemental resources for the intro curriculum.
+
+- Unit 1: Welcome & Setup
+- Unit 2: HTML + CSS
+- Unit 3: JavaScript Fundamentals I
+- Unit 4: JavaScript Fundamentals II
+- Unit 5: JavaScript Fundamentals II
 
 <br>
 

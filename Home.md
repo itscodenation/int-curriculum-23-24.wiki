@@ -1,17 +1,11 @@
-Absolutely! When creating the wiki on GitHub, you can create separate pages for each section and then link them on your main welcome page.
-
-Here's how the welcome page would look with links to separate pages:
-
----
-
 # Welcome to the GitHub Wiki of Code Nation!
 
 :rocket: We are excited to have you on board on this incredible journey of learning and exploration. This Wiki is designed to provide you with all the necessary materials and resources that will guide you through various units of your coding journey.
 
 <br>
 
-## [Launch Materials](https://github.com/YourRepo/wiki/Launch-Materials)
-Get started with essential guides and resources that are crucial for your coding journey.
+## Resources
+- Launch Materials : Get started with essential guides and resources that are crucial for your coding journey.
 
 <br>
 

@@ -1,4 +1,3 @@
-## Launch Materials
 Get started with essential guides and resources that are crucial for your coding journey.
 
 |Resource | Description|

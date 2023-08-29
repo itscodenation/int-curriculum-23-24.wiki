@@ -1,3 +1,7 @@
+Get introduced to JavaScript, a powerful programming language that brings life to your web pages. This section covers variables, data types, operators, and DOM manipulation.
+
+<br>
+
 |Alignment|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
 |Intro to JS|[JavaScript Exploration](https://popcode.org/?snapshot=1113bcf6-994d-4243-9ffa-8d61b44a7371): Explore some basic JavaScript concepts students learn in the intro to JS unit.|To be developed|15|

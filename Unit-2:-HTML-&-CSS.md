@@ -1,3 +1,5 @@
+Dive deep into the building blocks of the web. Learn how to structure your web page and style it to your liking.
+
 |Focus|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
 |Intro to HTML| [Khan Academy: basic Terminology](https://www.khanacademy.org/computing/computer-programming/html-css/intro-to-html/v/making-webpages-intro): Whole group to introduction to basic terminology|N/A|3|

@@ -35,16 +35,16 @@ Learn about animations in web pages and understand the concept of collision dete
 ## [Non-Internet Activities](https://github.com/YourRepo/wiki/Non-Internet-Activities)
 Explore activities that do not require an internet connection but help in enhancing your coding skills.
 
-## :video_game: [Games](https://github.com/YourRepo/wiki/Games)
+## [Games](https://github.com/YourRepo/wiki/Games)
 Check out fun and educational games that will help you solidify your coding concepts.
 
-## :file_folder: [Other](https://github.com/YourRepo/wiki/Other)
+## [Other](https://github.com/YourRepo/wiki/Other)
 Explore other miscellaneous resources that will be beneficial for your coding journey.
 
-## :earth_americas: [Tech and Society](https://github.com/YourRepo/wiki/Tech-and-Society)
+## [Tech and Society](https://github.com/YourRepo/wiki/Tech-and-Society)
 Understand the impact of technology on society and the importance of being a responsible digital citizen.
 
-## :bust_in_silhouette: [Digital Citizenship](https://github.com/YourRepo/wiki/Digital-Citizenship)
+## [Digital Citizenship](https://github.com/YourRepo/wiki/Digital-Citizenship)
 Learn about the principles of digital citizenship and understand the importance of being a responsible netizen.
 
 <br>

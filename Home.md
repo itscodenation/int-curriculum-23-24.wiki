@@ -4,7 +4,7 @@
 
 <br>
 
-## Resources
+## Curriculum Resources
 - Launch Materials: 
   - Get started with essential guides and resources that are crucial for your coding journey.
 - Unit 1: Welcome & Setup
@@ -17,7 +17,7 @@
 
 <br>
 
-Code Nation has compiled resources to support student learning on days that Code Nation Volunteers or Program Managers are not in the room. We recommend that you choose the resources that fit your classroom and student needs. You can use a variety of different resources throughout the year, or just stick with one or two that you find work well. Pick and choose as you need.
+##Additional Resources
 
 - Digital Citizenship 
 - Non-Internet Activities

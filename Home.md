@@ -6,12 +6,6 @@
 
 ## Resources
 - Launch Materials : Get started with essential guides and resources that are crucial for your coding journey.
-
-<br>
-
-## [Units](https://github.com/YourRepo/wiki/Units)
-This page includes supplemental resources for the intro curriculum.
-
 - Unit 1: Welcome & Setup
 - Unit 2: HTML + CSS
 - Unit 3: JavaScript Fundamentals I

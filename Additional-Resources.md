@@ -68,3 +68,26 @@ General Lesson Plan
 | [Flexbox Defense](http://www.flexboxdefense.com/): Write CSS code to move defense towers into place to attack against enemies!|
 | [Grasshopper](https://grasshopper.app/): Grasshopper is the coding app for beginners. With fun, quick lessons on your phone, the app teaches adult learners to write real JavaScript.|
 | [Erase All Kittens](https://eraseallkittens.com/):E.A.K. is an online game that provides kids aged 8-14 with knowledge of both computational thinking and professional coding languages, to prepare them for 21st Century degrees and careers.|
+
+
+----
+
+
+
+### Tech in the News
+Tech in the News Lesson Plan
+It's important for students to be aware of what's happening in the tech industry and how it affects them. We suggest several topics, but you are welcome to add additional subjects or choose articles that are more recent. You can print articles and do this activity without computers, or have students read the articles online (check for news sites without paywalls) and answer questions on Google Classroom.
+
+Privacy (or not) Lesson
+|Section|What to Do|Materials|
+|:-------|:-------|:-------|
+|Do Now (5 min)|Give students headlines related to topic. Paper based reflection: What do you already know about this topic? How do you feel about this? How does this affect you? *Ex. "Do you think your phone is listening to you? Do you think other people could guess your passwords? Have you ever gotten spam emails or phone calls?"*|Paper do now|
+|Opening (3 min)|Set expectations for Tech in the News work time: **1** Choose one article and read the whole thing **2** Computers open, working the whole time **3** Eyes on your own screen (unless you are asking for/giving help)If you finish early, research articles with the same topic *Ex. "Today we'll be focused on internet privacy. Choose one of the articles that you just read the headline of and answer the questions. Be ready to discuss!"*|Poster paper with Tech in the News work time expectations|
+|Independent Practice(20 min)|Answer the following questions: (alter questions based on topic) **1** What is the article about? **2** What did you choose this article? Why does it interest you? **3** Describe the technology discussed in this article. **4**Could this technology be helpful in other ways? **5** What does this make you want to learn more about?|Computers OR Paper|
+|Group Discussion (12 min)|Options: **1** Have students pair up with students who read the same article and discuss.**2** Have students pair up with students who read a different article and discuss **3** If all students read the same article, discuss as a whole class|Computers OR Paper|
+|Closing / Exit ticket (5 min)|Turn and talk: What did you learned today? How will this change how you feel about/interact with tech?|NA|
+
+
+
+----
+

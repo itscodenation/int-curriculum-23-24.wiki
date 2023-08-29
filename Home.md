@@ -10,7 +10,7 @@ Here's how the welcome page would look with links to separate pages:
 
 <br>
 
-## :book: [Launch Materials](https://github.com/YourRepo/wiki/Launch-Materials)
+## 📖 [Launch Materials](https://github.com/YourRepo/wiki/Launch-Materials)
 Get started with essential guides and resources that are crucial for your coding journey.
 
 <br>

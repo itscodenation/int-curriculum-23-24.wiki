@@ -5,12 +5,20 @@
 <br>
 
 ## Resources
-- Launch Materials : Get started with essential guides and resources that are crucial for your coding journey.
+- Launch Materials: 
+  - Get started with essential guides and resources that are crucial for your coding journey.
 - Unit 1: Welcome & Setup
 - Unit 2: HTML + CSS
 - Unit 3: JavaScript Fundamentals I
 - Unit 4: JavaScript Fundamentals II
 - Unit 5: JavaScript Fundamentals II
+
+<br>
+
+Code Nation has compiled resources to support student learning on days that Code Nation Volunteers and Program Managers are not in the room. We recommend that you choose the resources that fit your classroom and student needs. You can use multiple different resources throughout the year, or just stick with one or two that you find work well. However, regardless of what you plan to teach on your non-Code Nation days, it's important to establish clear and consistent classroom procedures and routines that stay the same every day. This will help your students be most successful because they will know what to expect every day.
+
+- Digital Citizenship: 
+  - Learn about the principles of digital citizenship and understand the importance of being a responsible netizen.
 
 <br>
 
@@ -34,8 +42,6 @@ Explore other miscellaneous resources that will be beneficial for your coding jo
 ## [Tech and Society](https://github.com/YourRepo/wiki/Tech-and-Society)
 Understand the impact of technology on society and the importance of being a responsible digital citizen.
 
-## [Digital Citizenship](https://github.com/YourRepo/wiki/Digital-Citizenship)
-Learn about the principles of digital citizenship and understand the importance of being a responsible netizen.
 
 <br>
 

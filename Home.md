@@ -17,7 +17,7 @@
 
 <br>
 
-##Additional Resources
+## Additional Resources
 
 - Digital Citizenship 
 - Non-Internet Activities

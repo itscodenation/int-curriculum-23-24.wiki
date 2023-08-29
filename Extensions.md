@@ -1,4 +1,4 @@
-## Animations and Collisions
+# Animations and Collisions
 
 |Resource and Description|
 |:-------|
@@ -9,7 +9,7 @@
 | [setInterval Lesson](https://docs.google.com/presentation/d/1jWm8e4xggJsYvT_WWwmZa-nqSEJCvH63QGrmsy04h1s/edit#slide=id.gc63b2358e_0_0): Coders will use setInterval to periodically execute functions|
 
 
-## Functions 
+# Functions 
 |Focus|Resource and Description|Solution|Minutes|
 |:-------|:-------|:-------|:-------|
 |Functions|[Calendar Activity](https://popcode.org/?snapshot=dad3634b-caa2-474e-b886-6727f88b7b21): This activity gives students more time to practice calling and working with functions by making a calendar.| [Calendar solution code](https://popcode.org/?snapshot=c1d61613-618a-441d-bb49-dc63a54edd88)|30|

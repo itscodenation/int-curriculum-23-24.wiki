@@ -2,7 +2,7 @@ Below, we've outlined recommended lesson plan structures for each of the differe
 
 ---
 
-### Code HS
+# Code HS
 
 [CodeHS](http://codehs.com) Lesson Plan<br>
 
@@ -22,7 +22,7 @@ CSS Select By Class Lesson
 
 ---
 
-### Codecademy
+# Codecademy
 
 [Codecademy](https://www.codecademy.com) Lesson Plan<br>
 
@@ -42,7 +42,7 @@ HTML Basics Lesson
 
 ---
 
-### Khan Academy
+# Khan Academy
 
 [Khan Academy](https://www.khanacademy.org/) Lesson Plan<br>
 
@@ -61,7 +61,7 @@ HTML Basics Lesson
 
 ---
 
-### CS Principles
+# CS Principles
 
 [CS Principles](https://curriculum.code.org/csp/) Lesson Plan<br>
 
@@ -79,7 +79,7 @@ General Lesson Plan
 
 ---
 
-### Creative Computing Guide
+# Creative Computing Guide
 
 [Scratch](http://scratched.gse.harvard.edu/guide/) Lesson Plan<br>
 

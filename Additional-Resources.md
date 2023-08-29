@@ -1,3 +1,5 @@
+## Digital Citizenship
+
 Learn about the principles of digital citizenship and understand the importance of being a responsible netizen.
 
 <br>
@@ -43,3 +45,26 @@ General Lesson Plan
 |[Risk Check for New Tech](https://www.commonsense.org/education/digital-citizenship/lesson/risk-check-for-new-tech): New tech, like location services and smart devices, helps make our lives easier and opens opportunities that didn't exist before. But these innovations also come with a cost -- especially to our privacy. Help students consider the benefits and drawbacks of these new technologies -- and decide whether they're ultimately worth it.| Privacy and Security|50|
 |[How Young is Too Young for Social Media](https://www.commonsense.org/education/digital-citizenship/lesson/how-young-is-too-young-for-social-media): Kids have to be at least 13 to sign up for most social media platforms. But we know that many tweens work around the restriction. In doing so they can connect with peers and have fun, but they're also vulnerable to a number of risks -- mainly overuse and challenges to their social-emotional health. Reflecting on age-appropriate content and behaviors can help students think through social media's effects on all of us, regardless of our age.| Privacy and Security|50|
 |[Debating the Privacy Line](https://www.commonsense.org/education/digital-citizenship/lesson/debating-the-privacy-line): Often, the more information we have, the better decisions we're able to make. The power of data can benefit both individuals and governments. But who can be trusted with the responsibility of having all this data? Can governments collect and use it fairly and without violating our privacy? Help students think through this question and become thoughtful influencers of data policy and practice.| Privacy and Security|55|
+
+---
+
+## Non-Internet Activities
+
+|Resource and Description|
+|:-------|
+|[Tech & Society Writing Prompts](https://docs.google.com/document/d/12LI8rWUpS_XMb0sZuLvCmKHRmuHUSPyhiE6vtesU7bs/edit?usp=sharing): Tech & Society writing prompts, specifically for students who cannot do much coding practice at home and/or have limited access.|
+|[Nine Themes of Digital Citizenship](https://www.digitalcitizenship.net/nine-elements.html): Overview of 9 themes of Digital Citizenship.|
+[Icebreakers and Teambuilder Bank](https://docs.google.com/document/d/1NuY9Fcipkr4JSiwShOp7SZCj3JR-VGaXVLEG9mPKPGg/edit): A list of icebreakers for any setting.|
+
+----
+
+## Games
+
+|Resource and Description|
+|:-------|
+| [Typing](https://docs.google.com/presentation/d/18-1xt6VBbh5WM6afUbYJOWO2Gd9hgTaMFhZOz6gV6qc/edit?usp=sharing): In this lesson, the students are given type based games that will improve typing skills and speed.|
+| [Code Combat](https://codecombat.com/): CodeCombat is a platform for students to learn computer science while playing through a real game.|
+| [Lightbot](http://lightbot.com/flash.html): Program Lightbot to light up all of the blue squares!|
+| [Flexbox Defense](http://www.flexboxdefense.com/): Write CSS code to move defense towers into place to attack against enemies!|
+| [Grasshopper](https://grasshopper.app/): Grasshopper is the coding app for beginners. With fun, quick lessons on your phone, the app teaches adult learners to write real JavaScript.|
+| [Erase All Kittens](https://eraseallkittens.com/):E.A.K. is an online game that provides kids aged 8-14 with knowledge of both computational thinking and professional coding languages, to prepare them for 21st Century degrees and careers.|

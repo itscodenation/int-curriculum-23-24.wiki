@@ -1,3 +1,7 @@
+Learn about the principles of digital citizenship and understand the importance of being a responsible netizen.
+
+<br>
+
 |Resource & Description|Theme|Minutes|
 |:-------|:-------|:-------|
 |[My Digital Life is Like...](https://www.commonsense.org/education/digital-citizenship/lesson/my-digital-life-is-like): We often use our phones or other devices without even thinking about it. But paying closer attention to how -- and how much -- we use digital media can help us find better balance in our lives. Challenge students to truly consider how digital media adds to -- or takes away from -- their overall quality of life.| Media Balance and Wellbeing|45|
